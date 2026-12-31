@@ -1,10 +1,6 @@
 name: goreleaser
 
-on:
-  push:
-    tags:
-      - "*" # triggers only if push new tag version
-
+on: workflow_dispatch
 jobs:
   goreleaser:
     runs-on: ubuntu-18.04  # due to CGO we need to user an older version
